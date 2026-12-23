@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cozy Corner Bookshop &amp; Reading Nooks Coloring Book — Sample Preview</title>
+  <style>
+    :root { --bg: #faf6f0; --surface: #ffffff; --ink: #292018; --muted: #6b5b4b; --accent: #b45309; --accent-hover: #92400e; --border: #e7dfd3; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .hero { background: linear-gradient(155deg, #291d14 0%, #452f1e 55%, #5c3d26 100%); color: #fefaf4; padding: 64px 20px 56px; text-align: center; }
+    .badge { display: inline-block; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; text-transform: uppercase; margin-bottom: 18px; }
+    .hero h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 800; line-height: 1.15; max-width: 780px; margin: 0 auto 16px; }
+    .hero p { font-size: 1.1rem; color: #f5e9da; max-width: 620px; margin: 0 auto 28px; }
+    .cta-btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; font-size: 1.05rem; padding: 15px 30px; border-radius: 12px; box-shadow: 0 10px 24px rgba(180,83,9,0.35); }
+    .cta-btn:hover { background: var(--accent-hover); }
+    .container { max-width: 1080px; margin: 0 auto; padding: 52px 20px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin: 32px 0 52px; }
+    .sample-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px; cursor: zoom-in; }
+    .sample-card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px; border: 1px solid #ece4d8; display: block; }
+    .sample-caption { margin-top: 12px; font-size: 0.94rem; font-weight: 600; text-align: center; }
+    .bottom-cta { background: var(--surface); border: 2px solid var(--accent); border-radius: 20px; padding: 40px 24px; text-align: center; }
+    footer { text-align: center; padding: 24px 20px 40px; color: var(--muted); font-size: 0.88rem; }
+    .lightbox { position: fixed; inset: 0; background: rgba(20,14,10,0.86); display: none; align-items: center; justify-content: center; padding: 24px; z-index: 999; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 92vw; max-height: 90vh; border-radius: 10px; background: #fff; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="badge">Bold &amp; Easy Cozy Edition · 12 Printable Pages</div>
+    <h1>Cozy Corner Bookshop &amp; Reading Nooks Coloring Book</h1>
+    <p>Plush reading armchairs, rainy bay-window nooks, overflowing bookshelves, and sleepy bookshop cats in crisp thick black outlines—made for alcohol markers &amp; Procreate.</p>
+    <a class="cta-btn" href="https://jjb816.gumroad.com/l/cozy-bookshop-coloring" target="_blank" rel="noopener">Get All 12 Printable Pages — $3</a>
+  </section>
+  <main class="container">
+    <h2 style="text-align:center;">Sample Preview Gallery (4 of 12 Pages)</h2>
+    <div class="gallery">
+      <div class="sample-card" onclick="openLightbox('samples/page-01.png', 'Plush Reading Armchair')"><img src="samples/page-01.png" alt="Page 1" /><div class="sample-caption">Page 01 · Reading Armchair</div></div>
+      <div class="sample-card" onclick="openLightbox('samples/page-02.png', 'Rainy Bay-Window Nook')"><img src="samples/page-02.png" alt="Page 2" /><div class="sample-caption">Page 02 · Rainy Bay Window</div></div>
+      <div class="sample-card" onclick="openLightbox('samples/page-03.png', 'Overflowing Bookshelf')"><img src="samples/page-03.png" alt="Page 3" /><div class="sample-caption">Page 03 · Rolling Ladder Shelf</div></div>
+      <div class="sample-card" onclick="openLightbox('samples/page-05.png', 'Corner Bookshop Storefront')"><img src="samples/page-05.png" alt="Page 5" /><div class="sample-caption">Page 05 · Corner Storefront</div></div>
+    </div>
+    <section class="bottom-cta">
+      <h2 style="margin-bottom:10px;">Ready to Color All 12 Cozy Bookshop Pages?</h2>
+      <p style="color:var(--muted);margin-bottom:24px;">Download the complete 12-page printable pack + offline Save-as-PDF sheet right now for $3.</p>
+      <a class="cta-btn" href="https://jjb816.gumroad.com/l/cozy-bookshop-coloring" target="_blank" rel="noopener">Download Full Pack on Gumroad ($3)</a>
+    </section>
+  </main>
+  <footer>Cozy Corner Bookshop &amp; Reading Nooks Coloring Book · Bold &amp; Easy Printable Series</footer>
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()"><img id="lightbox-img" src="" alt="" /></div>
+  <script>
+    function openLightbox(src, alt) { document.getElementById('lightbox-img').src = src; document.getElementById('lightbox-img').alt = alt; document.getElementById('lightbox').classList.add('open'); }
+    function closeLightbox() { document.getElementById('lightbox').classList.remove('open'); }
+  </script>
+</body>
+</html>
